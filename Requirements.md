@@ -25,7 +25,7 @@ kaldi 와 morfessor 의 경우 링크를 참조하여 설치를 진행하시기 
 나머지는 Ubuntu 16.04 LTS 초기 상태를 기준으로 아래와 같은 패키지들을 설치하는 것이 좋습니다
 
 ```
-sudo apt-get install  zlib1g-dev make automake autoconf libtool
+sudo apt-get install zlib1g-dev make automake autoconf libtool
 sudo apt-get install libatlas3-base
 sudo apt-get install build-essential
 sudo apt install python
