@@ -35,3 +35,23 @@ sudo apt install unzip
 sudo apt-get install sox
 sudo apt-get install sox libsox-fmt-mp3
 ```
+
+## 3. Link to kaldi
+
+`path.sh` 파일을 열고 `KALDI_ROOT` 변수를 환경에 맞게 설정합니다.
+```
+export KALDI_ROOT=/home/ubuntu/_tools_/kaldi
+```
+
+기존 `steps` 과 `utils`를 지우고 환경에 맞게 경로를 지정하여 symbolic link 를 만들어줍니다.
+대부분의 kaldi script 들은 wsj recipe 아래 있습니다.
+
+```
+rm -f steps
+ln -s /home/ubuntu/_tools_/kaldi/egs/wsj/s5/steps steps
+rm -f utils
+ln -s /home/ubuntu/_tools_/kaldi/egs/wsj/s5/utils utils
+```
+
+
+
