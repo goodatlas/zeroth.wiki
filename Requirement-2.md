@@ -10,6 +10,7 @@
 
 ## 2. Package installation
 ```
+sudo apt-get install parallel
 sudo apt-get install g++ openjdk-7-jdk python-dev python3-dev
 sudo python3 -m pip install JPype1-py3
 sudo python3 -m pip install konlpy
