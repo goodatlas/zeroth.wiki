@@ -32,6 +32,7 @@ sudo apt install python
 sudo apt-get install python-pip python-dev
 python -m pip install awscli
 sudo apt install unzip
+sudo apt-get install flac
 sudo apt-get install sox
 sudo apt-get install sox libsox-fmt-mp3
 ```
