@@ -12,8 +12,10 @@
 일반적으로 1시간의 녹음 오디오를 만드는데에는 2~3시간이 걸립니다.
 [모아코인](https://play.google.com/store/apps/details?id=com.goodatlas.morecoin)에서 제시하는 문장들을 정확히 읽으시면 불일치/일치 판정을 거쳐 녹음 시간이 누적됩니다.
 
-음성을 1시간 이상 녹음하신 후, 녹음에 사용하신 nickname 을 [lucasjo@goodatlas.com](lucasjo@goodatlas.com)
-으로 알려주시면 공개 음성 DB에 접근할 수 있는 AWS temporary credential 을 발급합니다.
+음성을 1시간 이상 녹음하신 후, ~~녹음에 사용하신 nickname 을 [lucasjo@goodatlas.com](lucasjo@goodatlas.com)~~
+~~으로 알려주시면 공개 음성 DB에 접근할 수 있는 AWS temporary credential 을 발급합니다.~~
+최신 업데이트 모아코인앱에서 `마이페이지` > `데이터 기부 동의` 메뉴에서 원하시는 이메일을 설정하시면
+필요한 시간에 설정한 이메일로 AWS temporary credential을 발급해드립니다.
 한번 발급된 credential 은 12 시간 동안 해당 정보에 접근할 수 있는 권한을 갖습니다.
 지속적으로 데이터가 모임에 따라 최신 음성 DB에 다시 접근하시고 싶은 경우에는 [모아코인](https://play.google.com/store/apps/details?id=com.goodatlas.morecoin)을 지인에게 소개하여
 1시간의 새로운 음성기부를 하고 새로 받게되는 credential 을 공유하시면 되겠습니다. 
