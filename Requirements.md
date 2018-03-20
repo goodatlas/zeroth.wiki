@@ -26,6 +26,7 @@ kaldi 와 morfessor 의 경우 링크를 참조하여 설치를 진행하시기 
 
 ```
 sudo apt-get install zlib1g-dev make automake autoconf libtool
+sudo apt-get install subversion
 sudo apt-get install libatlas3-base
 sudo apt-get install build-essential
 sudo apt install python
