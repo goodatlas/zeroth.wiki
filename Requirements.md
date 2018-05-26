@@ -36,6 +36,9 @@ sudo apt install unzip
 sudo apt-get install flac
 sudo apt-get install sox
 sudo apt-get install sox libsox-fmt-mp3
+curl "https://bootstrap.pypa.io/get-pip.py" -o "get-pip.py"
+sudo python get-pip.py
+sudo python3 get-pip.py
 ```
 
 ## 3. Link to kaldi
