@@ -21,7 +21,7 @@ kaldi 외 대부분의 패키지는 아래 패키지 설치 방법을 참조하�
 * [AWS CLI(Command Line Interface)](https://aws.amazon.com/ko/cli/)
 * flac, sox, unzip
 
-나머지는 Ubuntu 16.04 LTS 초기 상태를 기준으로 아래와 같은 패키지들을 설치하는 것이 좋습니다
+Ubuntu 16.04 LTS 초기 상태를 기준으로 아래와 같은 패키지들을 설치하는 것이 좋습니다
 
 ```
 sudo apt-get update
