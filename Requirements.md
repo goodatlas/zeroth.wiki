@@ -15,10 +15,9 @@ LANG="ko_KR.UTF-8"
 
 ## 2. Package List
 먼저 설치해야하는 패키지 리스트는 아래와 같습니다
-kaldi 와 morfessor 의 경우 링크를 참조하여 설치를 진행하시기 바랍니다
-
+kaldi 외 대부분의 패키지는 아래 패키지 설치 방법을 참조하시기 바랍니다
+ 
 * [kaldi](https://github.com/kaldi-asr/kaldi) (nvcc cuda 8.0 library needed)
-* [Morfessor](https://github.com/aalto-speech/morfessor) (ver 2.0.1) 
 * [AWS CLI(Command Line Interface)](https://aws.amazon.com/ko/cli/)
 * flac, sox, unzip
 
