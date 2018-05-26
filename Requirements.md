@@ -1,7 +1,7 @@
 ## 1. Locale setup
-제로스 프로젝트에서 모든 텍스트 인코딩은 UTF-8을 기준으로 합니다
+제로스 프로젝트에서 모든 텍스트 인코딩은 UTF-8을 기준으로 합니다.
 LM(Language Model)을 만드는데 중요함으로 미리 설정해 두는 것이 정신건강에 좋습니다.
-언어팩을 설치하고 `/etc/default/locale` 파일을 수정합니다
+언어팩을 설치하고 `/etc/default/locale` 파일을 수정합니다.
 
 ```
 sudo locale-gen ko_KR.UTF-8
@@ -14,7 +14,7 @@ LANG="ko_KR.UTF-8"
 ```
 
 ## 2. Package List
-먼저 설치해야하는 패키지 리스트는 아래와 같습니다
+먼저 설치해야하는 패키지 리스트는 아래와 같습니다.
 kaldi 외 대부분의 패키지는 아래 패키지 설치 방법을 참조하시기 바랍니다
  
 * [kaldi](https://github.com/kaldi-asr/kaldi) (nvcc cuda 8.0 library needed)
