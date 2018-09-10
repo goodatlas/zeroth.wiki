@@ -40,6 +40,7 @@ sudo apt-get install sox libsox-fmt-mp3
 curl "https://bootstrap.pypa.io/get-pip.py" -o "get-pip.py"
 sudo python get-pip.py
 sudo python3 get-pip.py
+sudo apt-get install gawk
 ```
 
 ## 3. Link to kaldi
