@@ -25,22 +25,22 @@ kaldi 외 대부분의 패키지는 아래 패키지 설치 방법을 참조하�
 Ubuntu 16.04 LTS 초기 상태를 기준으로 아래와 같은 패키지들을 설치하는 것이 좋습니다
 
 ```
-sudo apt-get update
-sudo apt-get install zlib1g-dev make automake autoconf libtool
-sudo apt-get install subversion
-sudo apt-get install libatlas3-base
-sudo apt-get install build-essential
-sudo apt install python
-sudo apt-get install python-pip python-dev
-python -m pip install awscli
-sudo apt install unzip
-sudo apt-get install flac
-sudo apt-get install sox
-sudo apt-get install sox libsox-fmt-mp3
-curl "https://bootstrap.pypa.io/get-pip.py" -o "get-pip.py"
-sudo python get-pip.py
-sudo python3 get-pip.py
-sudo apt-get install gawk
+sudo apt-get update;
+sudo apt-get install zlib1g-dev make automake autoconf libtool;
+sudo apt-get install subversion;
+sudo apt-get install libatlas3-base;
+sudo apt-get install build-essential;
+sudo apt install python;
+sudo apt-get install python-pip python-dev;
+python -m pip install awscli;
+sudo apt install unzip;
+sudo apt-get install flac;
+sudo apt-get install sox;
+sudo apt-get install sox libsox-fmt-mp3;
+curl "https://bootstrap.pypa.io/get-pip.py" -o "get-pip.py";
+sudo python get-pip.py;
+sudo python3 get-pip.py;
+sudo apt-get install gawk;
 ```
 
 ## 3. Link to kaldi
