@@ -30,21 +30,21 @@ Ubuntu 16.04 LTS 초기 상태를 기준으로 아래와 같은 패키지들을 
 
 ```
 sudo apt-get update;
-sudo apt-get install zlib1g-dev make automake autoconf libtool;
-sudo apt-get install subversion;
-sudo apt-get install libatlas3-base;
-sudo apt-get install build-essential;
-sudo apt install python;
-sudo apt-get install python-pip python-dev;
-python -m pip install awscli;
-sudo apt install unzip;
-sudo apt-get install flac;
-sudo apt-get install sox;
-sudo apt-get install sox libsox-fmt-mp3;
+sudo apt-get install -y zlib1g-dev make automake autoconf libtool;
+sudo apt-get install -y subversion;
+sudo apt-get install -y libatlas3-base;
+sudo apt-get install -y build-essential;
+sudo apt-get install -y python;
+sudo apt-get install -y python-pip python-dev;
+sudo python -m pip install awscli;
+sudo apt-get install -y unzip;
+sudo apt-get install -y flac;
+sudo apt-get install -y sox;
+sudo apt-get install -y libsox-fmt-all;
 curl "https://bootstrap.pypa.io/get-pip.py" -o "get-pip.py";
 sudo python get-pip.py;
 sudo python3 get-pip.py;
-sudo apt-get install gawk;
+sudo apt-get install -y gawk;
 ```
 
 ## 3. Link to kaldi
